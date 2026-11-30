@@ -190,14 +190,14 @@ categories:
         rules:
           include:
             - (name:colombia-roads)
-            - (name:colombia-planet-road-surface-data)
+            - (name:hotosm_col_roads)
           exclude:
         metadata_overrides:
-          - dataset_name: colombia-planet-road-surface-data
+          - dataset_name: hotosm_col_roads
             comments: This dataset is complementary and adds value to the subcategory.
 
         complementary_datasets:
-          - dataset_name: colombia-planet-road-surface-data
+          - dataset_name: hotosm_col_roads
 
 
 #HEALTH AND EDUCATION
