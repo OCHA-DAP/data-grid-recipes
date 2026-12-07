@@ -96,6 +96,11 @@ categories:
           include:
             - (name:haiti-humanitarian-access-severity)
           exclude:
+        metadata_overrides:
+          - dataset_name: haiti-humanitarian-access-severity
+            display_state: incomplete
+            comments: The dataset is not up-to-date.
+
 
 #FOOD SECURITY NUTRITION POVERTY
   - name: food_security_nutrition_poverty
