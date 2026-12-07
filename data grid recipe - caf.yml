@@ -49,7 +49,7 @@ categories:
         metadata_overrides:
           - dataset_name: caf-jiaf-humanitarian-needs-pin-and-severity
             display_state: incomplete
-            comments: JIAF turned out of date up on GHO launch
+            comments: The dataset is not up-to-date.
           - dataset_name: global-hpc-hno
             comments: This dataset is complementary and adds value to the subcategory.
 
