@@ -98,13 +98,9 @@ categories:
         description: Tabular or vector data describing the location of natural hazards, permissions, active fighting, or other access constraints that impact the delivery of humanitarian interventions.
         rules:
           include:
-            - (name:burkina-faso-humanitarian-access)
           exclude:
-        metadata_overrides:
-          - dataset_name: burkina-faso-humanitarian-access
-            display_state: incomplete
-            comments: This data is only shared between specific partners and is not available on HDX.
-
+            - (private:false)
+            - (private:true)
 
 #FOOD SECURITY NUTRITION POVERTY
   - name: food_security_nutrition_poverty
