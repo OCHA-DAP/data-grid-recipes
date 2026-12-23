@@ -97,9 +97,15 @@ categories:
         description: Tabular or vector data describing the location of natural hazards, permissions, active fighting, or other access constraints that impact the delivery of humanitarian interventions.
         rules:
           include:
+            - (name:acaps-humanitarian-access-dataset)
           exclude:
-            - (private:false)
-            - (private:true)
+        metadata_overrides:
+          - dataset_name: acaps-humanitarian-access-dataset
+            comments: This dataset is complementary and adds value to the subcategory.
+
+        complementary_datasets:
+          - dataset_name: acaps-humanitarian-access-dataset
+
 
 #FOOD SECURITY NUTRITION POVERTY
   - name: food_security_nutrition_poverty
@@ -133,11 +139,6 @@ categories:
           include:
             - (name:republique-centrafricaine-analyse-de-la-malnutrition-aigue-de-l-ipc)
           exclude:
-        metadata_overrides:
-          - dataset_name: republique-centrafricaine-analyse-de-la-malnutrition-aigue-de-l-ipc
-            display_state: incomplete
-            comments: 
-
 #FOOD PRICES
       - name: food_prices
         title: Food Prices
